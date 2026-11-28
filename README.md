@@ -10,6 +10,8 @@ Lets Claude (and other AI assistants) talk to your **Adobe Lightroom Classic** p
 > **Needs:** Lightroom Classic on macOS or Windows. Nothing else — no programming required.
 > **Other languages:** [繁體中文](README.zh-TW.md)
 
+> 若要在 Windows 上从 `Jiachen777/lightroom-mcp` 安装依赖已更新的版本，请参阅 [Codex 本地安装](docs/windows-codex.md)。
+
 ---
 
 ## Install (Claude Desktop — easiest, 3 steps)
